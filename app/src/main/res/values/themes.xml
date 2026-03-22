@@ -1,0 +1,15 @@
+<resources>
+    <!-- Base application theme using Backpack's theme -->
+    <style name="Theme.Flightscry" parent="BpkTheme">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/bpkCoreAccent</item>
+        <item name="colorPrimaryVariant">@color/bpkCoreAccent</item>
+        <item name="colorOnPrimary">@color/bpkTextOnDark</item>
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/bpkCoreAccent</item>
+        <item name="colorSecondaryVariant">@color/bpkCoreAccent</item>
+        <item name="colorOnSecondary">@color/bpkTextOnDark</item>
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/bpkCoreAccent</item>
+    </style>
+</resources>

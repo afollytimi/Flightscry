@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpkSurfaceDefault"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- App Header -->
+        <net.skyscanner.backpack.text.BpkText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Flightscry"
+            android:textColor="@color/bpkTextPrimary"
+            android:layout_marginBottom="4dp"
+            app:bpkTextStyle="heading1" />
+
+        <net.skyscanner.backpack.text.BpkText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your upcoming flight"
+            android:textColor="@color/bpkTextSecondary"
+            android:layout_marginBottom="24dp"
+            app:bpkTextStyle="bodyDefault" />
+
+        <!-- Flight Information Card -->
+        <net.skyscanner.backpack.card.BpkCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:bpkCardCornerStyle="large"
+            app:bpkCardElevation="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Flight Information"
+                    android:textColor="@color/bpkTextSecondary"
+                    android:layout_marginBottom="8dp"
+                    app:bpkTextStyle="label2" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Flight Number"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SK 4821"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="heading3" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/bpkLine"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="12dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Airline"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Skyscanner Air"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Date"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="25 Mar 2026"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Class"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Economy"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </net.skyscanner.backpack.card.BpkCardView>
+
+        <!-- Route Overview -->
+        <net.skyscanner.backpack.card.BpkCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:bpkCardCornerStyle="large"
+            app:bpkCardElevation="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Route"
+                    android:textColor="@color/bpkTextSecondary"
+                    android:layout_marginBottom="16dp"
+                    app:bpkTextStyle="label2" />
+
+                <!-- Airport codes and arrow row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <!-- Departure Airport -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+
+                        <net.skyscanner.backpack.text.BpkText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="LHR"
+                            android:textColor="@color/bpkCoreAccent"
+                            app:bpkTextStyle="heading1" />
+
+                        <net.skyscanner.backpack.text.BpkText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="London Heathrow"
+                            android:textColor="@color/bpkTextSecondary"
+                            app:bpkTextStyle="caption" />
+
+                    </LinearLayout>
+
+                    <!-- Arrow / Duration -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+
+                        <net.skyscanner.backpack.text.BpkText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="→"
+                            android:textColor="@color/bpkTextSecondary"
+                            android:textSize="24sp" />
+
+                        <net.skyscanner.backpack.text.BpkText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2h 45m"
+                            android:textColor="@color/bpkTextSecondary"
+                            app:bpkTextStyle="caption" />
+
+                        <net.skyscanner.backpack.text.BpkText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Direct"
+                            android:textColor="@color/bpkStatusSuccessSpot"
+                            app:bpkTextStyle="caption" />
+
+                    </LinearLayout>
+
+                    <!-- Arrival Airport -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+
+                        <net.skyscanner.backpack.text.BpkText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="CDG"
+                            android:textColor="@color/bpkCoreAccent"
+                            app:bpkTextStyle="heading1" />
+
+                        <net.skyscanner.backpack.text.BpkText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Paris Charles de Gaulle"
+                            android:textColor="@color/bpkTextSecondary"
+                            app:bpkTextStyle="caption" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </net.skyscanner.backpack.card.BpkCardView>
+
+        <!-- Departure Card -->
+        <net.skyscanner.backpack.card.BpkCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:bpkCardCornerStyle="large"
+            app:bpkCardElevation="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Departure"
+                    android:textColor="@color/bpkTextSecondary"
+                    android:layout_marginBottom="12dp"
+                    app:bpkTextStyle="label2" />
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LHR"
+                    android:textColor="@color/bpkTextPrimary"
+                    android:layout_marginBottom="4dp"
+                    style="@style/bpkTextHeading1" />
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="London Heathrow Airport"
+                    android:textColor="@color/bpkTextSecondary"
+                    android:layout_marginBottom="12dp"
+                    app:bpkTextStyle="bodyDefault" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/bpkLine"
+                    android:layout_marginBottom="12dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Departure Time"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="08:30"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="heading3" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Terminal"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Terminal 2"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Gate"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Gate B14"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </net.skyscanner.backpack.card.BpkCardView>
+
+        <!-- Arrival Card -->
+        <net.skyscanner.backpack.card.BpkCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:bpkCardCornerStyle="large"
+            app:bpkCardElevation="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Arrival"
+                    android:textColor="@color/bpkTextSecondary"
+                    android:layout_marginBottom="12dp"
+                    app:bpkTextStyle="label2" />
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="CDG"
+                    android:textColor="@color/bpkTextPrimary"
+                    android:layout_marginBottom="4dp"
+                    style="@style/bpkTextHeading1" />
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Paris Charles de Gaulle Airport"
+                    android:textColor="@color/bpkTextSecondary"
+                    android:layout_marginBottom="12dp"
+                    app:bpkTextStyle="bodyDefault" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/bpkLine"
+                    android:layout_marginBottom="12dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Arrival Time"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="11:15"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="heading3" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Terminal"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Terminal 2E"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Baggage Belt"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Belt 7"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </net.skyscanner.backpack.card.BpkCardView>
+
+        <!-- Passenger Card -->
+        <net.skyscanner.backpack.card.BpkCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:bpkCardCornerStyle="large"
+            app:bpkCardElevation="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <net.skyscanner.backpack.text.BpkText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Passenger"
+                    android:textColor="@color/bpkTextSecondary"
+                    android:layout_marginBottom="12dp"
+                    app:bpkTextStyle="label2" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Name"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Alex Johnson"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Seat"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="22A (Window)"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Booking Ref"
+                        android:textColor="@color/bpkTextSecondary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SKY7X2Q"
+                        android:textColor="@color/bpkTextPrimary"
+                        app:bpkTextStyle="bodyDefault" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </net.skyscanner.backpack.card.BpkCardView>
+
+    </LinearLayout>
+</ScrollView>
